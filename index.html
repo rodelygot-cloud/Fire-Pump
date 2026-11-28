@@ -2,23 +2,71 @@
 <html>
 
 <head>
-<title>AR Model</title>
+    <meta charset="UTF-8">
+    <title>Fire Pump 75HP AR Viewer</title>
 
-<script type="module"
-src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js">
-</script>
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js">
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .header {
+            text-align: center;
+            padding: 15px;
+            background: #d62828;
+            color: white;
+        }
+
+        .instructions {
+            text-align: center;
+            padding: 10px;
+        }
+
+        model-viewer {
+            width: 100%;
+            height: 70vh;
+            background: white;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #666;
+        }
+    </style>
 
 </head>
 
 <body>
 
-<model-viewer
-src="Fire_Pump_75HP.glb"
-ar
-camera-controls
-auto-rotate
-style="width:100%; height:100vh;">
-</model-viewer>
+    <div class="header">
+        <h1>Fire Pump 75HP</h1>
+        <p>Augmented Reality Viewer</p>
+    </div>
+
+    <div class="instructions">
+        <p>Rotate with your finger.</p>
+        <p>Tap the AR button to place the pump in your environment.</p>
+    </div>
+
+    <model-viewer
+        src="Fire_Pump_75HP.glb"
+        ar
+        ar-modes="scene-viewer webxr quick-look"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1">
+    </model-viewer>
+
+    <div class="footer">
+        Designed by RL Innovative Design & Engineering Services
+    </div>
 
 </body>
 
